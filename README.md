@@ -1,4 +1,4 @@
-# Applicazione Didattica per la Visualizzazione dei Procedimenti di Teoria dei Grafi
+<img width="1609" height="2268" alt="image" src="https://github.com/user-attachments/assets/6ceae425-9790-4975-baec-59fe0216a2a0" /><img width="1609" height="2268" alt="image" src="https://github.com/user-attachments/assets/c93fc1c6-182c-49c9-b718-cf973f771235" /># Applicazione Didattica per la Visualizzazione dei Procedimenti di Teoria dei Grafi
 
 Applicazione web moderna sviluppata in **React 18 + TypeScript + Vite + Tailwind CSS** per studenti universitari del corso di Teoria dei Grafi.
 L'applicazione visualizza passo-passo ogni iterazione degli algoritmi presenti nel programma di studio, permettendo il controllo interattivo della riproduzione, l'ispezione delle strutture dati matematiche e la modifica/creazione di grafi personalizzati.
@@ -40,24 +40,53 @@ L'applicazione visualizza passo-passo ogni iterazione degli algoritmi presenti n
 
 ## 🚀 Istruzioni per l'Avvio
 
+### Prerequisiti
+
+Prima di avviare l'applicazione è necessario avere installato:
+
+- **Node.js** (versione 18 o superiore consigliata)
+- **npm** (installato automaticamente insieme a Node.js)
+
+Per verificare l'installazione:
+
+```bash
+node --version
+npm --version
+
 ### 1. Installazione Dipendenze
 ```bash
 npm install
 ```
 
-### 2. Avvio Server di Sviluppo
+È inoltre consigliato utilizzare:
+- Git per clonare il repository
+- Un editor come Visual Studio Code
+
+### 1. Clonazione del Repository
+```bash
+git clone https://github.com/AlessioNataleScarpa/Applicazione-visualizzazione-procedimenti-teoria-dei-Grafi.git
+cd Applicazione-visualizzazione-procedimenti-teoria-dei-Grafi
+```
+
+### 2. Installazione Dipendenze
+
+```bash
+npm install
+```
+
+### 3. Avvio Server di Sviluppo
 ```bash
 npm run dev
 ```
 Apri il browser all'indirizzo `http://localhost:5173`.
 
-### 3. Esecuzione Test Automatizzati
+### 4. Esecuzione Test Automatizzati
 ```bash
 npm test
 ```
 Esegue i test di correttezza matematica e di gestione dei casi limite con Vitest.
 
-### 4. Build di Produzione
+### 5. Build di Produzione
 ```bash
 npm run build
 ```
