@@ -21,12 +21,12 @@ L'applicazione visualizza passo-passo ogni iterazione degli algoritmi presenti n
 
 ### 1. Minimo Albero Ricoprente (MST)
 - **Kruskal (con Union-Find / `COMP`)**: ordinamento dei lati per costo crescente, gestione componenti connesse con array `COMP`, rilevamento e scarto esplicito dei cicli.
-- **Prim-Dijkstra (Versione Non Efficiente $O(n^3)$)**: partizione esplicita in insiemi $S$ e $\bar{S}$, calcolo dei lati del taglio $[S, \bar{S}]$, selezione del minimo e crescita dell'albero ricoprente.
+- **Prim-Dijkstra (Versione Non Efficiente O(n^3))**: partizione esplicita in insiemi $S$ e $\bar{S}$, calcolo dei lati del taglio $[S, \bar{S}]$, selezione del minimo e crescita dell'albero ricoprente.
 - **Prim (Versione Efficiente $O(n^2)$)**: array dei nodi visitati $V$, array dei costi al taglio $C$, selezione del perno $k$ e rilassamento locale dei vicini non visitati.
 
 ### 2. Cammini Minimi
-- **Dijkstra (Versione Non Efficiente $O(n^3)$)**: selezione globale nel taglio orientato uscente $[S, \bar{S}]^+$ con criterio $D_i + c_{ij}$.
-- **Dijkstra (Versione Efficiente $O(n^2)$)**: array distanze $D$, predecessori $pred$ e inclusione $V$, con rilassamento degli archi uscenti dal nodo estratto.
+- **Dijkstra (Versione Non Efficiente O(n^3))**: selezione globale nel taglio orientato uscente $[S, \bar{S}]^+$ con criterio $D_i + c_{ij}$.
+- **Dijkstra (Versione Efficiente O(n^2))**: array distanze $D$, predecessori $pred$ e inclusione $V$, con rilassamento degli archi uscenti dal nodo estratto.
 - **Floyd-Warshall ($O(n^3)$)**: calcolo All-Pairs Shortest Path con **visualizzazione simultanea delle due matrici** $D^{(k)}$ e $pred^{(k)}$ per ogni $k = 0 \dots n$, evidenziazione delle celle aggiornate e strumento interattivo di ricostruzione del cammino tra qualsiasi coppia di nodi.
 
 ### 3. Problemi di Flusso
