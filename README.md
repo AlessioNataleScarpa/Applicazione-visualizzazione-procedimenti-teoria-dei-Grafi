@@ -1,4 +1,4 @@
-<img width="1609" height="2268" alt="image" src="https://github.com/user-attachments/assets/6ceae425-9790-4975-baec-59fe0216a2a0" /><img width="1609" height="2268" alt="image" src="https://github.com/user-attachments/assets/c93fc1c6-182c-49c9-b718-cf973f771235" /># Applicazione Didattica per la Visualizzazione dei Procedimenti di Teoria dei Grafi
+# Applicazione Didattica per la Visualizzazione dei Procedimenti di Teoria dei Grafi
 
 Applicazione web moderna sviluppata in **React 18 + TypeScript + Vite + Tailwind CSS** per studenti universitari del corso di Teoria dei Grafi.
 L'applicazione visualizza passo-passo ogni iterazione degli algoritmi presenti nel programma di studio, permettendo il controllo interattivo della riproduzione, l'ispezione delle strutture dati matematiche e la modifica/creazione di grafi personalizzati.
