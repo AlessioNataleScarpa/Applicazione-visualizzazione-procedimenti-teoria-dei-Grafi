@@ -27,12 +27,12 @@ L'applicazione visualizza passo-passo ogni iterazione degli algoritmi presenti n
 ### 2. Cammini Minimi
 - **Dijkstra (Versione Non Efficiente O(n^3))**: selezione globale nel taglio orientato uscente $[S, \bar{S}]^+$ con criterio $D_i + c_{ij}$.
 - **Dijkstra (Versione Efficiente O(n^2))**: array distanze $D$, predecessori $pred$ e inclusione $V$, con rilassamento degli archi uscenti dal nodo estratto.
-- **Floyd-Warshall ($O(n^3)$)**: calcolo All-Pairs Shortest Path con **visualizzazione simultanea delle due matrici** $D^{(k)}$ e $pred^{(k)}$ per ogni $k = 0 \dots n$, evidenziazione delle celle aggiornate e strumento interattivo di ricostruzione del cammino tra qualsiasi coppia di nodi.
+- **Floyd-Warshall (O(n^3))**: calcolo All-Pairs Shortest Path con **visualizzazione simultanea delle due matrici** $D^{(k)}$ e $pred^{(k)}$ per ogni $k = 0 \dots n$, evidenziazione delle celle aggiornate e strumento interattivo di ricostruzione del cammino tra qualsiasi coppia di nodi.
 
 ### 3. Problemi di Flusso
 - **Ford-Fulkerson (Max Flow - Min Cut)**:
   - **Verifica dell'ammissibilità del flusso iniziale**: se viola i vincoli di capacità o di conservazione, tutti i flussi iniziali vengono automaticamente azzerati come da specifica.
-  - **Rete Residua $R(x)$**: archi in avanti ($c_{ij} - x_{ij}$) e archi all'indietro ($x_{ij}$).
+  - **Rete Residua R(x)**: archi in avanti ($c_{ij} - x_{ij}$) e archi all'indietro ($x_{ij}$).
   - **Cammini Aumentanti**: identificazione del cammino $P$ e calcolo del collo di bottiglia $\delta$.
   - **Teorema del Massimo Flusso - Minimo Taglio**: calcolo finale della partizione del taglio $(S, T)$, identificazione dei lati saturi del taglio e verifica matematica $\text{Flusso Massimo} = \text{Capacità Taglio Minimo}$.
 
